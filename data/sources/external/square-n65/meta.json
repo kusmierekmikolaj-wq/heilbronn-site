@@ -1,5 +1,5 @@
 {
- "ref": "Nathan Sudermann-Merx search campaign, December 2026: stress-weighted ruin-and-recreate (scheme adapted from cnemri/heilbronn-alphaevolve; C1 and symmetric orbits), soft-min basin hopping, vertical seeding, trust-region SLP polish",
- "credit": "Nathan Sudermann-Merx, December 2026",
- "note": "Found by ruin-and-recreate / basin-hopping search; coordinates are the SLP-polished double-precision optimum, truncated toward zero."
+  "ref": "Mikołaj Kuśmierek (ORCID 0009-0005-5544-1772), December 2026; https://github.com/kusmierekmikolaj-wq/heilbronn-square-n65-lean4",
+  "credit": "Mikołaj Kuśmierek, December 2026",
+  "note": "Starting from the square n=65 configuration by Nathan Sudermann-Merx (0.001381058935), two iterated single-triple orientation flips (triples (13, 18, 46) then (6, 10, 47)) followed by exact trust-region HiGHS SLP optimization raised the minimum triangle area to 0.001394916221702104959323374821 (+1.0034%). Independently formally verified in Lean 4.37.1."
 }
